@@ -20,9 +20,9 @@ Monéva is a soft-luxury personal finance companion for people managing irregula
 - Activity: searchable/filterable transaction ledger (initially filter by type), manual income/expense entry.
 - Goals: create jars, set targets, contribute and withdraw in the local ledger.
 - Budget: weekly spending limit, monthly category limits and remaining amounts.
-- Insights: monthly summary, compound-interest and inflation calculators, beginner lessons.
+- Insights: monthly money summary, compound-interest and inflation calculators.
 - Reflect: monthly money reflection prompts.
-- Settings: profile, currency, theme, weekly budget, JSON backup/restore and CSV export.
+- Personal centre (opened from the profile icon): profile, currency, theme, weekly budget, JSON backup/restore and CSV export.
 
 ## MVP (included in this prototype)
 - Responsive desktop/mobile interface.
@@ -34,16 +34,17 @@ Monéva is a soft-luxury personal finance companion for people managing irregula
 - Monthly income and expense totals.
 - Weekly spending total and weekly spending limit.
 - Savings jars with targets, balances, contributions and withdrawals.
-- Emergency, personal, business and travel starter jars.
+- Emergency Fund and Personal Savings starter jars; additional jar types are added by the user.
 - Savings progress indicators.
 - Monthly category spending bars.
-- Monthly category budgets.
+- User-created monthly category budgets, with preset suggestions and custom budget names.
 - Subscription placeholders and recurring expense concepts (full subscription management is a later release).
 - Monthly reflection.
 - Compound-interest and inflation calculators.
-- Beginner financial literacy cards.
+- Monthly money summary and compound-interest/inflation calculators in Insights.
 - JSON backup/restore and CSV transaction export.
-- User preferences and local persistence.
+- Personal centre for profile preferences, theme, JSON backup/restore and CSV export.
+- iPhone Home Screen icon, web app manifest and standalone display metadata.
 
 ## Future releases
 ### V1.1 — Planning and recurring expenses
@@ -176,7 +177,8 @@ This is a static site and can be deployed without a backend:
 4. Framework preset: Other. Build command: leave blank. Output directory: `.` (root).
 5. Deploy. Vercel will serve `index.html`.
 6. Open the deployed URL on your phone and add it to your home screen if desired.
-7. Export a JSON backup before switching browsers/devices.
+7. On iPhone, open the deployed site in Safari, tap Share → Add to Home Screen. The Monéva icon and standalone app display metadata are included.
+8. Export a JSON backup before switching browsers/devices.
 
 ## Recommended next engineering steps
 1. Test add income, add expense, create goal, contribute, withdraw, delete transaction and restore backup.
@@ -186,3 +188,11 @@ This is a static site and can be deployed without a backend:
 5. Add a dedicated transfer ledger so contributions/withdrawals reconcile cleanly with account cash balances.
 6. Add accessibility audit, form validation, timezone-safe date handling and automated tests.
 7. Only then consider authentication/cloud sync and third-party financial integrations.
+
+
+## Update notes
+- The default savings jars are Emergency Fund and Personal Savings only.
+- Budget categories are not pre-populated; users add a preset or custom category from the Add budget picker.
+- Savings contributions ask for amount and date only; no note/description is requested.
+- The profile icon opens the Personal Centre on desktop and mobile.
+- The Money Basics section has been removed from Insights.
